@@ -40,7 +40,8 @@ python main.py --pretrain --dataset banking --n_ind_class 27 --divide_seed 0 \
   --bert_model ../bert-base-uncased --gpu_id 0
 ```
 
-Run the full ReBound training branch:
+Run the full ReBound training branch (`vae_fpb` is the branch name kept from
+development):
 
 ```bash
 python main.py --train --trainer vae_fpb --dataset banking --n_ind_class 27 \
@@ -80,23 +81,6 @@ run_banking_ace.sh           reference Banking run (hyperparameter source of tru
 DATASET_FORMAT.md            dataset layout and TSV columns
 figures/overview.png         framework overview (Fig. 1)
 ```
-
-## Paper-to-Code Mapping
-
-| Paper component | Implementation |
-|---|---|
-| SPR | `Utils/fsgcd_graph_diffusion.py`, `discovery_branches/discovery_vae_fsgcd.py` |
-| CABS | `Utils/vae_proto_boundary_model.py`, `Utils/synthetic_generation.py`, `discovery_branches/discovery_vae_proto_boundary.py` |
-| ReBound (SPR + CABS) | `--trainer vae_fpb` |
-
-Several historical identifiers are kept in file names and command-line flags:
-`baseline` is the original discovery branch, `vae_fpb` is the ReBound branch, and
-`FSGCD`-named utilities belong to SPR. Module-level settings used in the paper:
-SPR diffusion with `--fsgcd_retrieval_topk 3`, `--fsgcd_anchor_ratio 0.25`,
-`--fsgcd_support_blend 0.5` and `--fsgcd_retrieval_temperature 0.2`; CABS with
-`--proto_boundary_condition_source condproto` and
-`--proto_boundary_replay_mode old_ind_ood`. Remaining settings (batch size,
-learning rate, epochs, memory size, loss weights) are in `run_banking_ace.sh`.
 
 ## Citation
 
