@@ -1,6 +1,6 @@
-# ReBound: Continual Generalized Intent Discovery
+# Toward Open-World Continual Generalized Intent Discovery with Semantic Pseudo-Label Refinement and Condition-Aware Boundary Synthesis
 
-Code for **ReBound**, a method for continual generalized intent discovery. ReBound
+Code for **ReBound**, the method proposed in the paper above. ReBound
 combines **Semantic Pseudo-Label Refinement (SPR)** with **Condition-Aware Boundary
 Synthesis (CABS)** on top of a dual-view contrastive backbone, and is evaluated on
 Banking77, CLINC150 and MASSIVE.
@@ -102,8 +102,9 @@ learning rate, epochs, memory size, loss weights) are in `run_banking_ace.sh`.
 
 ```bibtex
 @inproceedings{rebound2027,
-  title     = {ReBound: Continual Generalized Intent Discovery with
-               Semantic Pseudo-Label Refinement and Boundary Synthesis},
+  title     = {Toward Open-World Continual Generalized Intent Discovery with
+               Semantic Pseudo-Label Refinement and Condition-Aware Boundary
+               Synthesis},
   author    = {TODO},
   booktitle = {TODO},
   year      = {2027}
