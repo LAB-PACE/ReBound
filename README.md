@@ -98,13 +98,6 @@ SPR diffusion with `--fsgcd_retrieval_topk 3`, `--fsgcd_anchor_ratio 0.25`,
 `--proto_boundary_replay_mode old_ind_ood`. Remaining settings (batch size,
 learning rate, epochs, memory size, loss weights) are in `run_banking_ace.sh`.
 
-## Additional Implementations
-
-Bundled for comparison and kept in self-contained directories: `llm_implementation/`
-(LLM-based continual discovery), `plpcl_multistage/` (PLPCL multistage baseline) and
-`gid_implementation/` (GID and GID-FPB branches). Each directory ships its own
-`requirements.txt` and a `run_banking*.sh` entry script.
-
 ## Citation
 
 ```bibtex
